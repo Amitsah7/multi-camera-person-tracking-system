@@ -1,0 +1,1041 @@
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 4, Updated shared list: ['1', '4']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '4', '5']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '4']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '4', '2']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '4']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '4', '2']
+DEBUG:root:Clicked ID 4, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '5']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1']
+DEBUG:root:Clicked ID 6, Updated shared list: ['1', '6']
+DEBUG:root:Clicked ID 7, Updated shared list: ['1', '6', '7']
+DEBUG:root:Clicked ID 9, Updated shared list: ['1', '6', '7', '9']
+DEBUG:root:Clicked ID 11, Updated shared list: ['1', '6', '7', '9', '11']
+DEBUG:root:Clicked ID 6, Updated shared list: ['1', '7', '9', '11']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 2, Updated shared list: ['2']
+DEBUG:root:Clicked ID 1, Updated shared list: ['2', '1']
+DEBUG:root:Clicked ID 3, Updated shared list: ['2', '1', '3']
+DEBUG:root:Clicked ID 6, Updated shared list: ['2', '1', '3', '6']
+DEBUG:root:Clicked ID 6, Updated shared list: ['2', '1', '3']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '3']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '3', '5']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '3']
+DEBUG:root:Clicked ID 17, Updated shared list: ['1', '3', '17']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 11, Updated shared list: ['1', '2', '11']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 6, Updated shared list: ['1', '6']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 11, Updated shared list: ['1', '2', '11']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initiINFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 2, Updated shared list: ['2']
+DEBUG:root:Clicked ID 6, Updated shared list: ['2', '6']
+DEBUG:root:Clicked ID 11, Updated shared list: ['2', '6', '11']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 2, Updated shared list: ['2']
+DEBUG:root:Clicked ID 9, Updated shared list: ['2', '9']
+DEBUG:root:Clicked ID 4, Updated shared list: ['2', '9', '4']
+DEBUG:root:Clicked ID 8, Updated shared list: ['2', '9', '4', '8']
+DEBUG:root:Clicked ID 9, Updated shared list: ['2', '4', '8']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 6, Updated shared list: ['1', '2', '6']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 2, Updated shared list: ['2']
+DEBUG:root:Clicked ID 7, Updated shared list: ['2', '7']
+DEBUG:root:Clicked ID 6, Updated shared list: ['2', '7', '6']
+DEBUG:root:Clicked ID 5, Updated shared list: ['2', '7', '6', '5']
+DEBUG:root:Clicked ID 7, Updated shared list: ['2', '6', '5']
+DEBUG:root:Clicked ID 11, Updated shared list: ['2', '6', '5', '11']
+DEBUG:root:Clicked ID 19, Updated shared list: ['2', '6', '5', '11', '19']
+DEBUG:root:Clicked ID 29, Updated shared list: ['2', '6', '5', '11', '19', '29']
+DEBUG:root:Clicked ID 15, Updated shared list: ['2', '6', '5', '11', '19', '29', '15']
+DEBUG:root:Clicked ID 42, Updated shared list: ['2', '6', '5', '11', '19', '29', '15', '42']
+DEBUG:root:Clicked ID 24, Updated shared list: ['2', '6', '5', '11', '19', '29', '15', '42', '24']
+DEBUG:root:Clicked ID 55, Updated shared list: ['2', '6', '5', '11', '19', '29', '15', '42', '24', '55']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2', '5']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2', '5']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 8, Updated shared list: ['1', '2', '8']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2', '8', '5']
+DEBUG:root:Clicked ID 11, Updated shared list: ['1', '2', '8', '5', '11']
+DEBUG:root:Clicked ID 24, Updated shared list: ['1', '2', '8', '5', '11', '24']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2', '5']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 6, Updated shared list: ['1', '2', '6']
+DEBUG:root:Clicked ID 28, Updated shared list: ['1', '2', '6', '28']
+DEBUG:root:Clicked ID 31, Updated shared list: ['1', '2', '6', '28', '31']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2', '6', '28', '31', '5']
+DEBUG:root:Clicked ID 8, Updated shared list: ['1', '2', '6', '28', '31', '5', '8']
+DEBUG:root:Clicked ID 42, Updated shared list: ['1', '2', '6', '28', '31', '5', '8', '42']
+DEBUG:root:Clicked ID 24, Updated shared list: ['1', '2', '6', '28', '31', '5', '8', '42', '24']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 8, Updated shared list: ['1', '2', '8']
+DEBUG:root:Clicked ID 24, Updated shared list: ['1', '2', '8', '24']
+DEBUG:root:Clicked ID 15, Updated shared list: ['1', '2', '8', '24', '15']
+DEBUG:root:Clicked ID 19, Updated shared list: ['1', '2', '8', '24', '15', '19']
+DEBUG:root:Clicked ID 29, Updated shared list: ['1', '2', '8', '24', '15', '19', '29']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 8, Updated shared list: ['1', '2', '8']
+DEBUG:root:Clicked ID 42, Updated shared list: ['1', '2', '8', '42']
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.embedder.embedder_pytorch:MobileNetV2 Embedder for Deep Sort initialised
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- gpu enabled: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- half precision: False
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- max batch size: 16
+INFO:deep_sort_realtime.embedder.embedder_pytorch:- expects BGR: True
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+INFO:deep_sort_realtime.deepsort_tracker:DeepSort Tracker initialised
+INFO:deep_sort_realtime.deepsort_tracker:- max age: 30
+INFO:deep_sort_realtime.deepsort_tracker:- appearance threshold: 0.2
+INFO:deep_sort_realtime.deepsort_tracker:- nms threshold: OFF
+INFO:deep_sort_realtime.deepsort_tracker:- max num of appearance features: 100
+INFO:deep_sort_realtime.deepsort_tracker:- overriding track class : No
+INFO:deep_sort_realtime.deepsort_tracker:- today given : No
+INFO:deep_sort_realtime.deepsort_tracker:- in-build embedder : Yes
+INFO:deep_sort_realtime.deepsort_tracker:- polygon detections : No
+DEBUG:root:Clicked ID 1, Updated shared list: ['1']
+DEBUG:root:Clicked ID 2, Updated shared list: ['1', '2']
+DEBUG:root:Clicked ID 5, Updated shared list: ['1', '2', '5']
+DEBUG:root:Clicked ID 8, Updated shared list: ['1', '2', '5', '8']
